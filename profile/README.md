@@ -100,7 +100,7 @@ JWT 기반 인증 시스템으로 사용자별 세션 관리 및 개인화된 �
 <img width="1920" height="1080" alt="채린  발표 자료06_메인기능03" src="https://github.com/user-attachments/assets/31a1e087-c481-48df-a21c-2853c8dcf467" />
 <img width="1922" height="1080" alt="채린  발표 자료07_메인기능04" src="https://github.com/user-attachments/assets/2f312f55-3555-4ec5-b7e5-22fc09604bc6" />
 <img width="1922" height="1080" alt="채린  발표 자료08_메인기능05" src="https://github.com/user-attachments/assets/c4a13d25-c93f-4072-9f2c-9a6a8d5888e9" />
-<img width="1920" height="1080" alt="채린  발표 자료09_메인기능06" src="https://github.com/user-attachments/assets/13e0b3b9-fe01-453d-8d45-c005803622c0" />
+![채린  발표 자료09_메인기능06](https://github.com/user-attachments/assets/b86b9cba-4353-463b-97dc-bf3f0d0ea007)
 <img width="1920" height="1080" alt="채린  발표 자료10_수정01" src="https://github.com/user-attachments/assets/7ed09858-2be2-413c-904f-3d02b939b8f6" />
 <img width="1920" height="1080" alt="채린  발표 자료11_수정02" src="https://github.com/user-attachments/assets/d43a7934-366f-495c-8d51-1584ee3479b4" />
 <img width="1920" height="1080" alt="채린  발표 자료12_추천01" src="https://github.com/user-attachments/assets/5dd90f11-98fd-4887-beda-afe7e19f4b03" />
@@ -109,9 +109,9 @@ JWT 기반 인증 시스템으로 사용자별 세션 관리 및 개인화된 �
 <img width="1920" height="1080" alt="태규님  발표 자료15_진단02" src="https://github.com/user-attachments/assets/15fb6267-87f6-47f6-9c3c-721100bee4b2" />
 <img width="1920" height="1080" alt="태규님  발표 자료16_진단02" src="https://github.com/user-attachments/assets/7882733a-47fb-4583-beb6-71602c9fc1a3" />
 <img width="1920" height="1080" alt="태규님  발표 자료17_연습01" src="https://github.com/user-attachments/assets/1e59ebf5-66c5-4aba-850b-95aa53e37f21" />
-<img width="1920" height="1080" alt="태규님  발표 자료18_연습02" src="https://github.com/user-attachments/assets/45ffecd3-ba70-4010-abe8-a5cc1f66a2c8" />
-<img width="1920" height="1080" alt="태규님  발표 자료19_연습03" src="https://github.com/user-attachments/assets/e8bdf068-1305-4067-b910-2652bbe75db9" />
-<img width="1920" height="1080" alt="정호님  발표 자료21_팀원" src="https://github.com/user-attachments/assets/c350f180-0416-4b89-86b4-cfa736f40bff" />
+![태규님  발표 자료18_연습02](https://github.com/user-attachments/assets/021b6d61-e09a-4571-96e1-ed35dd362a1e)
+![태규님  발표 자료19_연습03](https://github.com/user-attachments/assets/923a35f8-c6e0-4480-b820-c7d2399300f4)
+<img width="1920" height="1080" alt="정호님  발표 자료21_팀원" src="https://github.com/user-attachments/assets/083960e0-c9f3-4a00-99dc-e4a3502973c8" />
 <img width="1920" height="1080" alt="정호님  발표 자료22_개발 스택" src="https://github.com/user-attachments/assets/fc70fd1a-4a0c-43e6-af3a-b2ddbc90a698" />
 
 
