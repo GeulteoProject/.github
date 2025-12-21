@@ -74,7 +74,6 @@
 <img width="1920" height="1080" alt="태규님  발표 자료17_연습01" src="https://github.com/user-attachments/assets/1e59ebf5-66c5-4aba-850b-95aa53e37f21" />
 <img width="1920" height="1080" alt="태규님  발표 자료18_연습02" src="https://github.com/user-attachments/assets/45ffecd3-ba70-4010-abe8-a5cc1f66a2c8" />
 <img width="1920" height="1080" alt="태규님  발표 자료19_연습03" src="https://github.com/user-attachments/assets/e8bdf068-1305-4067-b910-2652bbe75db9" />
-<img width="1920" height="1080" alt="정호님  발표 자료20_시연 영상" src="https://github.com/user-attachments/assets/7b21868c-f0fb-4269-8401-3e415a9674d5" />
 <img width="1920" height="1080" alt="정호님  발표 자료21_팀원" src="https://github.com/user-attachments/assets/d73290cb-c189-4f0b-96f2-29096cace46c" />
 <img width="1920" height="1080" alt="정호님  발표 자료22_개발 스택" src="https://github.com/user-attachments/assets/fc70fd1a-4a0c-43e6-af3a-b2ddbc90a698" />
 
